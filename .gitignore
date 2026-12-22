@@ -1,12 +1,47 @@
-venv/
+# Secrets & local environment
 .env
+.env.*
+*.key
+*.pem
+
+# Python environments & caches
+venv/
+.venv/
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+catboost_info/
+
+# Office temp lock files & excluded submission / PII artifacts
+~$*
+All Students Contact Information.docx
+Manuscript.docx
+Complete Research Dataset.xlsx
+*.docx
+*.xlsx
+*.ris
+
+# Local raw / intermediate / archived dumps (keep out of public repo)
 data/raw/
 data/processed/
+data/quality_check/
 data/annotated/amazon_200_blind_key.csv
+FINAL_SUBMISSION/
+_archive_old_runs/
+intermediate/
+charts/
+outputs/
+
+# Large model artifacts & raw prediction dumps
 models/*.pt
 models/*.safetensors
 models/*.joblib
 reports/cross_platform/youtube_28k_predictions.csv
-.ipynb_checkpoints/
+
+# Local Assignment 3 scratch files (preserved on disk, excluded from GitHub)
+README_STRUCTURE.md
+src/build_assignment3_report.py
+src/fake_review_iio_pipeline.py
+src/iio_rulebook.py
+src/outputs.py
